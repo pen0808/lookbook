@@ -1,0 +1,22 @@
+"use client"
+
+export default function RootError({
+  error,
+  reset,
+}: {
+  error: Error & { digest?: string }
+  reset: () => void
+}) {
+  return (
+    <div className="flex min-h-[70vh] flex-col items-center justify-center gap-4 px-4 text-center">
+      <h2 className="text-2xl font-bold text-lookbook-800">Something went wrong</h2>
+      <p className="text-lookbook-600">{error.message}</p>
+      <button
+        onClick={reset}
+        className="rounded-full bg-lookbook-800 px-6 py-3 text-sm font-semibold text-lookbook-50 transition-colors hover:bg-lookbook-950"
+      >
+        Try again
+      </button>
+    </div>
+  )
+}

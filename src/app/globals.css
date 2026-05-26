@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lookbook-50: #f8f6f3;
+  --color-lookbook-100: #eeeae3;
+  --color-lookbook-200: #dbd2c4;
+  --color-lookbook-300: #c4b5a0;
+  --color-lookbook-400: #b0987d;
+  --color-lookbook-500: #a18467;
+  --color-lookbook-600: #94745b;
+  --color-lookbook-700: #7b5e4c;
+  --color-lookbook-800: #654e42;
+  --color-lookbook-900: #534238;
+  --color-lookbook-950: #2c221d;
+}
